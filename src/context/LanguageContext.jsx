@@ -5,6 +5,11 @@ const LanguageContext = createContext();
 
 const translations = {
     tr: {
+        seo: {
+            title: "Doğukan Dizayn | Profesyonel Web Tasarım ve Geliştirme Ajansı",
+            description: "Dönüşüm odaklı web siteleri, UI/UX tasarımı ve premium dijital çözümler. Markanızı dijitalde zirveye taşıyalım.",
+            keywords: "web tasarım, web geliştirme, ui/ux tasarımı, dijital ajans, e-ticaret çözümleri, seo"
+        },
         banner: "Hizmetlerimiz global olarak sunulmaktadır. Teslim süreleri tüm ülkeler için aynıdır.",
         nav: {
             problems: "Analiz",
@@ -15,6 +20,10 @@ const translations = {
             talkToUs: "Bizimle Konuşun",
             portfolio: "Projeler",
             founder: "Hakkımda"
+        },
+        mobileMenu: {
+            followUs: "Takip Et",
+            languageSelector: "Dil Seçimi"
         },
         leadPopup: {
             title: "İşletmenizi Birlikte Büyütelim",
@@ -455,6 +464,11 @@ const translations = {
         }
     },
     en: {
+        seo: {
+            title: "Doğukan Dizayn | Professional Web Design & Development Agency",
+            description: "Conversion-focused websites, UI/UX design, and premium digital solutions. Let's elevate your brand in the digital world.",
+            keywords: "web design, web development, ui/ux design, digital agency, e-commerce solutions, seo"
+        },
         banner: "Our services are provided globally.",
         nav: {
             problems: "Analysis",
@@ -465,6 +479,10 @@ const translations = {
             talkToUs: "Talk to us",
             portfolio: "Projects",
             founder: "About Me"
+        },
+        mobileMenu: {
+            followUs: "Follow Us",
+            languageSelector: "Language Selection"
         },
         leadPopup: {
             title: "Let's Grow Your Business Together",
@@ -906,6 +924,11 @@ const translations = {
     },
     // Placeholders for other languages to be filled next
     ar: {
+        seo: {
+            title: "دوغوكـان ديـزاين | وكالـة تصميـم وتطويـر ويب احترافيـة",
+            description: "مواقع ويب تركز على التحويل، تصميم UI/UX وحلول رقمية متميزة. لنرفع علامتك التجارية في العالم الرقمي.",
+            keywords: "تصميم ويب، تطوير ويب، تصميم UI/UX، وكالة رقمية، حلول التجارة الإلكترونية، SEO"
+        },
         banner: "يتم تقديم الخدمات داخل تركيا فقط.",
         nav: {
             problems: "التحليل",
@@ -916,6 +939,10 @@ const translations = {
             talkToUs: "تحدث معنا",
             portfolio: "المشاريع",
             founder: "عني"
+        },
+        mobileMenu: {
+            followUs: "تابعنا",
+            languageSelector: "اختيار اللغة"
         },
         leadPopup: {
             title: "لننمِّ عملك معاً",
@@ -1406,6 +1433,11 @@ const translations = {
         }
     },
     de: {
+        seo: {
+            title: "Doğukan Dizayn | Professionelle Webdesign & Entwicklungsagentur",
+            description: "Conversion-orientierte Websites, UI/UX-Design und erstklassige digitale Lösungen. Lassen Sie uns Ihre Marke digital aufwerten.",
+            keywords: "webdesign, webentwicklung, ui/ux design, digitalagentur, e-commerce lösungen, seo"
+        },
         banner: "Dienstleistungen werden nur innerhalb der Türkei angeboten.",
         nav: {
             problems: "Analyse",
@@ -1416,6 +1448,10 @@ const translations = {
             talkToUs: "Sprich mit uns",
             portfolio: "Projekte",
             founder: "Über mich"
+        },
+        mobileMenu: {
+            followUs: "Folge uns",
+            languageSelector: "Sprachauswahl"
         },
         leadPopup: {
             title: "Lassen Sie uns Ihr Geschäft gemeinsam ausbauen",
@@ -1906,6 +1942,11 @@ const translations = {
         }
     },
     it: {
+        seo: {
+            title: "Doğukan Dizayn | Agenzia Professionale di Web Design e Sviluppo",
+            description: "Siti web orientati alla conversione, design UI/UX e soluzioni digitali premium. Eleviamo il tuo brand nel mondo digitale.",
+            keywords: "web design, sviluppo web, design ui/ux, agenzia digitale, soluzioni e-commerce, seo"
+        },
         banner: "I servizi sono forniti solo all'interno della Turchia.",
         nav: {
             problems: "Analisi",
@@ -1916,6 +1957,10 @@ const translations = {
             talkToUs: "Parla con noi",
             portfolio: "Progetti",
             founder: "Su di me"
+        },
+        mobileMenu: {
+            followUs: "Seguici",
+            languageSelector: "Selezione Lingua"
         },
         leadPopup: {
             title: "Facciamo crescere la tua attività insieme",
@@ -2406,6 +2451,11 @@ const translations = {
         }
     },
     es: {
+        seo: {
+            title: "Doğukan Dizayn | Agencia Profesional de Diseño y Desarrollo Web",
+            description: "Sitios web centrados en la conversión, diseño UI/UX y soluciones digitales premium. Elevemos su marca en el mundo digital.",
+            keywords: "diseño web, desarrollo web, diseño ui/ux, agencia digital, soluciones de comercio electrónico, seo"
+        },
         banner: "Los servicios se proporcionan solo dentro de Turquía.",
         nav: {
             problems: "Análisis",
@@ -2416,6 +2466,10 @@ const translations = {
             talkToUs: "Hable con nosotros",
             portfolio: "Proyectos",
             founder: "Sobre mí"
+        },
+        mobileMenu: {
+            followUs: "Síguenos",
+            languageSelector: "Selección de Idioma"
         },
         leadPopup: {
             title: "Hagamos Crecer tu Negocio Juntos",

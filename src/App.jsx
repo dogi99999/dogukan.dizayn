@@ -17,57 +17,62 @@ import Portfolio from './components/Portfolio';
 import Founder from './components/Founder';
 import Testimonials from './components/Testimonials';
 import { LanguageProvider } from './context/LanguageContext';
+import { HelmetProvider } from 'react-helmet-async';
+import SEO from './components/SEO';
 
 function App() {
   return (
     <LanguageProvider>
-      <div className="bg-brand-black min-h-screen text-white selection:bg-brand-orange selection:text-white cursor-none"> {/* Disable default cursor here too for safety */}
-        <CustomCursor />
-        <TopBanner />
-        <div className="relative">
-          <Navbar />
-          <WhatsAppButton />
-          <LeadPopup />
-          <main>
-            <section id="hero">
-              <Hero />
-            </section>
+      <HelmetProvider>
+        <SEO />
+        <div className="bg-brand-black min-h-screen text-white selection:bg-brand-orange selection:text-white cursor-none"> {/* Disable default cursor here too for safety */}
+          <CustomCursor />
+          <TopBanner />
+          <div className="relative">
+            <Navbar />
+            <WhatsAppButton />
+            <LeadPopup />
+            <main>
+              <section id="hero">
+                <Hero />
+              </section>
 
-            <section id="logos">
-              <BrandCarousel />
-            </section>
+              <section id="logos">
+                <BrandCarousel />
+              </section>
 
-            <section id="problems">
-              <ProblemSolution />
-            </section>
+              <section id="problems">
+                <ProblemSolution />
+              </section>
 
-            <section id="portfolio">
-              <Portfolio />
-            </section>
+              <section id="portfolio">
+                <Portfolio />
+              </section>
 
-            <Services />
+              <Services />
 
-            <ServiceCategories />
+              <ServiceCategories />
 
-            <section id="plans">
-              <FeaturesSection />
-            </section>
+              <section id="plans">
+                <FeaturesSection />
+              </section>
 
-            <section id="faq">
-              <StatsFAQSection />
-            </section>
+              <section id="faq">
+                <StatsFAQSection />
+              </section>
 
-            <Founder />
+              <Founder />
 
-            <Testimonials />
+              <Testimonials />
 
-            <section id="contact">
-              <CTASection />
-            </section>
-          </main>
-          <Footer />
+              <section id="contact">
+                <CTASection />
+              </section>
+            </main>
+            <Footer />
+          </div>
         </div>
-      </div>
+      </HelmetProvider>
     </LanguageProvider>
   );
 }

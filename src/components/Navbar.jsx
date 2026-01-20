@@ -255,7 +255,7 @@ const Navbar = () => {
                             <div className="mt-auto space-y-8">
                                 {/* Mobile Socials */}
                                 <div>
-                                    <p className="text-text-gray text-sm font-medium uppercase tracking-wider mb-4">Takip Et</p>
+                                    <p className="text-text-gray text-sm font-medium uppercase tracking-wider mb-4">{t('mobileMenu.followUs')}</p>
                                     <div className="flex items-center gap-4">
                                         <a
                                             href="https://www.linkedin.com/in/do%C4%9Fukan-i%C5%9F%C3%A7i-300678221/"
@@ -280,7 +280,7 @@ const Navbar = () => {
 
                                 {/* Mobile Language Selector */}
                                 <div>
-                                    <p className="text-text-gray text-sm font-medium uppercase tracking-wider mb-4">Dil Seçimi</p>
+                                    <p className="text-text-gray text-sm font-medium uppercase tracking-wider mb-4">{t('mobileMenu.languageSelector')}</p>
                                     <div className="grid grid-cols-3 gap-2">
                                         {languages.map((lang) => (
                                             <button
