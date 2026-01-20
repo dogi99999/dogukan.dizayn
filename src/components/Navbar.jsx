@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import ContactModal from './ContactModal';
 import SearchModal from './SearchModal';
 import { useLanguage } from '../context/LanguageContext';
-import { Globe, Menu, X, Search } from 'lucide-react';
+import { Globe, Menu, X, Search, Linkedin, Instagram } from 'lucide-react';
 
 const Navbar = () => {
     const [activeSection, setActiveSection] = useState('hero');
@@ -89,36 +89,60 @@ const Navbar = () => {
                 className="sticky top-0 left-0 w-full z-50 glass-nav"
                 style={{ top: 0 }} // Enforce sticky top position
             >
-                <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center relative">
+                <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center relative gap-4">
                     {/* Animated Logo */}
-                    <div className="z-10 relative">
+                    <div className="z-10 relative flex-shrink-0">
                         <Logo />
                     </div>
 
-                    {/* Links - Absolutely Centered */}
-                    <div className="hidden md:flex space-x-1 items-center absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white/5 backdrop-blur-md px-2 py-1.5 rounded-full border border-white/10">
-                        {navLinks.map((link) => (
-                            <a
-                                key={link.id}
-                                href={link.href}
-                                className={`text-sm font-medium px-4 py-2 rounded-full transition-all duration-300 ${activeSection === link.id
-                                    ? 'bg-white text-black shadow-lg shadow-white/10'
-                                    : 'text-text-gray hover:text-white hover:bg-white/5'
-                                    }`}
-                            >
-                                {link.name}
-                            </a>
-                        ))}
+                    {/* Links - Centered in remaining space */}
+                    <div className="hidden lg:flex items-center justify-center flex-grow">
+                        <div className="flex space-x-1 items-center bg-white/5 backdrop-blur-md px-2 py-1.5 rounded-full border border-white/10">
+                            {navLinks.map((link) => (
+                                <a
+                                    key={link.id}
+                                    href={link.href}
+                                    className={`text-xs lg:text-sm font-medium px-3 py-2 rounded-full transition-all duration-300 whitespace-nowrap ${activeSection === link.id
+                                        ? 'bg-white text-black shadow-lg shadow-white/10'
+                                        : 'text-text-gray hover:text-white hover:bg-white/5'
+                                        }`}
+                                >
+                                    {link.name}
+                                </a>
+                            ))}
+                        </div>
                     </div>
 
-                    <div className="flex items-center space-x-4 z-10 relative">
+                    <div className="flex items-center space-x-2 md:space-x-4 z-10 relative flex-shrink-0">
+                        {/* Social Buttons (Hidden on mobile) */}
+                        <div className="hidden md:flex items-center gap-2">
+                            <a
+                                href="https://www.linkedin.com/in/do%C4%9Fukan-i%C5%9F%C3%A7i-300678221/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="flex items-center justify-center p-2.5 bg-white/5 border border-white/10 hover:border-brand-orange/60 hover:text-brand-orange rounded-full transition-all text-white/80"
+                                aria-label="LinkedIn"
+                            >
+                                <Linkedin size={18} />
+                            </a>
+                            <a
+                                href="https://www.instagram.com/dogukan_isci/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="flex items-center justify-center p-2.5 bg-white/5 border border-white/10 hover:border-brand-orange/60 hover:text-brand-orange rounded-full transition-all text-white/80"
+                                aria-label="Instagram"
+                            >
+                                <Instagram size={18} />
+                            </a>
+                        </div>
+
                         {/* Search Button (Visible on all screens) */}
                         <button
                             onClick={() => setIsSearchOpen(true)}
-                            className="p-2 text-white/80 hover:text-white transition-colors hover:bg-white/5 rounded-full"
+                            className="flex items-center justify-center p-2.5 bg-white/5 border border-brand-orange/30 hover:border-brand-orange/60 rounded-full transition-all group shadow-[0_0_10px_rgba(255,107,0,0.1)] hover:shadow-[0_0_15px_rgba(255,107,0,0.2)]"
                             aria-label="Search"
                         >
-                            <Search size={20} />
+                            <Search size={20} className="text-brand-orange group-hover:scale-110 transition-transform" />
                         </button>
 
                         {/* Language Selector */}
@@ -229,9 +253,34 @@ const Navbar = () => {
                             </div>
 
                             <div className="mt-auto space-y-8">
+                                {/* Mobile Socials */}
+                                <div>
+                                    <p className="text-text-gray text-sm font-medium uppercase tracking-wider mb-4">Takip Et</p>
+                                    <div className="flex items-center gap-4">
+                                        <a
+                                            href="https://www.linkedin.com/in/do%C4%9Fukan-i%C5%9F%C3%A7i-300678221/"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="flex items-center justify-center w-12 h-12 bg-white/5 border border-white/10 hover:border-brand-orange/60 hover:text-brand-orange rounded-lg transition-all text-white/80"
+                                            aria-label="LinkedIn"
+                                        >
+                                            <Linkedin size={24} />
+                                        </a>
+                                        <a
+                                            href="https://www.instagram.com/dogukan_isci/"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="flex items-center justify-center w-12 h-12 bg-white/5 border border-white/10 hover:border-brand-orange/60 hover:text-brand-orange rounded-lg transition-all text-white/80"
+                                            aria-label="Instagram"
+                                        >
+                                            <Instagram size={24} />
+                                        </a>
+                                    </div>
+                                </div>
+
                                 {/* Mobile Language Selector */}
                                 <div>
-                                    <p className="text-text-gray text-sm font-medium uppercase tracking-wider mb-4">Choose Language</p>
+                                    <p className="text-text-gray text-sm font-medium uppercase tracking-wider mb-4">Dil Seçimi</p>
                                     <div className="grid grid-cols-3 gap-2">
                                         {languages.map((lang) => (
                                             <button

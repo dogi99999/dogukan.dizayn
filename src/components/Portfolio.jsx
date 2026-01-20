@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useLanguage } from '../context/LanguageContext';
 import ProjectDetailModal from './ProjectDetailModal';
+import ContactModal from './ContactModal';
 import { X, ArrowRight } from 'lucide-react';
 
 const Portfolio = () => {
@@ -11,7 +12,9 @@ const Portfolio = () => {
     // Create an infinite array of items for the marquee
     const marqueeItems = [...portfolioItems, ...portfolioItems];
 
+
     const [selectedProjectId, setSelectedProjectId] = useState(null);
+    const [isContactModalOpen, setIsContactModalOpen] = useState(false);
     const selectedProject = portfolioItems.find(p => p.id === selectedProjectId);
 
     return (
@@ -123,9 +126,15 @@ const Portfolio = () => {
                     <ProjectDetailModal
                         project={selectedProject}
                         onClose={() => setSelectedProjectId(null)}
+                        onStartProject={() => setIsContactModalOpen(true)}
                     />
                 )}
             </AnimatePresence>
+
+            <ContactModal
+                isOpen={isContactModalOpen}
+                onClose={() => setIsContactModalOpen(false)}
+            />
         </section>
     );
 };

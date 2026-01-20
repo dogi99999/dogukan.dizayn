@@ -50,7 +50,7 @@ const LeadPopup = () => {
 
         // Construct professional mailto link
         const subject = `${t('leadPopup.emailSubject')}${formData.company || 'Bireysel'} | ${formData.name}`;
-        const body = `${t('leadPopup.emailBody')}${formData.name}%0D%0A${t('leadPopup.emailPhone')}${formData.phone}%0D%0A${t('leadPopup.emailCompany')}${formData.company || 'N/A'}%0D%0A${t('leadPopup.emailService')}${formData.service}`;
+        const body = `${t('leadPopup.emailBody')}${formData.name}\n${t('leadPopup.emailPhone')}${formData.phone}\n${t('leadPopup.emailCompany')}${formData.company || 'N/A'}\n${t('leadPopup.emailService')}${formData.service}`;
 
         window.location.href = `mailto:info@dogukandizayn.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 

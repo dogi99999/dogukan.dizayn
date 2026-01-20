@@ -54,9 +54,30 @@ const WhatsAppButton = () => {
                         initial={{ opacity: 0, x: 20, scale: 0.8 }}
                         animate={{ opacity: 1, x: 0, scale: 1 }}
                         exit={{ opacity: 0, scale: 0.8 }}
-                        className="bg-white text-black px-4 py-3 rounded-xl shadow-lg font-medium text-sm relative mr-2 whitespace-nowrap"
+                        className="bg-white text-black px-4 py-3 rounded-xl shadow-lg font-medium text-sm relative mr-2 whitespace-nowrap flex items-center gap-2"
                     >
-                        {t('whatsappButton.popup')}
+                        <span>
+                            {t('whatsappButton.popup').replace('🔥', '')}
+                        </span>
+                        <motion.span
+                            animate={{
+                                scale: [1, 1.25, 1],
+                                rotate: [-5, 5, -5],
+                                filter: [
+                                    'drop-shadow(0 0 2px #ff8d00)',
+                                    'drop-shadow(0 0 12px #ff4500)',
+                                    'drop-shadow(0 0 2px #ff8d00)'
+                                ]
+                            }}
+                            transition={{
+                                repeat: Infinity,
+                                duration: 0.6,
+                                ease: "easeInOut"
+                            }}
+                            className="inline-block origin-bottom text-lg"
+                        >
+                            🔥
+                        </motion.span>
                         {/* Triangle pointer */}
                         <div className="absolute top-1/2 -right-1.5 w-3 h-3 bg-white transform rotate-45 -translate-y-1/2 rounded-sm"></div>
                     </motion.div>

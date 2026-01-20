@@ -35,7 +35,7 @@ const FeaturesSection = () => {
 
                 <div className="flex flex-col gap-4">
                     <a
-                        href="mailto:info@dogukandizayn.com"
+                        href={`mailto:info@dogukandizayn.com?subject=${encodeURIComponent(t('emailTemplate.subject'))}&body=${encodeURIComponent(t('emailTemplate.body'))}`}
                         className="flex items-center justify-center gap-3 w-full py-4 rounded-lg bg-white text-black font-bold hover:bg-gray-200 transition-colors"
                     >
                         <Mail size={20} />

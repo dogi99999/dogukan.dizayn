@@ -53,7 +53,7 @@ const translations = {
             body: "Sayın Doğukan Bey,\n\nWeb siteniz üzerinden, profesyonel web tasarım ve geliştirme süreçleriniz hakkında bilgi almak amacıyla size ulaşıyorum.\n\nŞu an üzerinde çalıştığımız [Proje Adı/Sektör] projesi için sizin vizyonunuz ve teknik tecrübenizle değer katabileceğinizi düşünüyoruz.\n\nİş birliği modelleriniz ve çalışma prensipleriniz hakkında detaylı bir görüşme talep ediyoruz.\n\nİrtibat Bilgilerim:\nAd-Soyad: \nTelefon: \nŞirket (Varsa): \n\nDeğerli dönüşlerinizi bekliyoruz.\n\nSaygılarımla."
         },
         whatsappButton: {
-            popup: "Yardım mı lazım? Bizimle konuşun! 👋"
+            popup: "Dijital projenizi başlatalım 🔥"
         },
         marquee: {
             strategy: "Dijital Strateji",
@@ -71,11 +71,20 @@ const translations = {
             deliveryTime: "Ortalama proje teslim süresi: 14–21 gün",
             badge: "Sertifikalı Dijital Partner",
             trustedBy: "Güvenenler",
-            founders: "25+ Kurucu & Lider",
-            headline: "Markanız İçin Dijital Deneyimler İnşaa Ediyoruz",
+            founders: "25+ Kurucu & Lider bizi tercih etmektedir",
+            headline: "Markanız İçin Dijital Deneyimler İnşa Ediyoruz",
             subheadline: "Stratejik tasarım ve premium geliştirme ile işletmenizi dönüştürüyoruz.",
             cta: "Projeye Başla",
-            secondaryCta: "İşlerimizi Görün"
+            secondaryCta: "İşlerimizi Görün",
+            carousel: {
+                item1: "UX Odaklı Tasarım",
+                item2: "Dönüşüm Odaklı Yaklaşım",
+                item3: "Performans & Hız Optimizasyonu",
+                item4: "Modern Web Teknolojileri",
+                item5: "Güvenli & Ölçeklenebilir Yapı",
+                item6: "Global Hizmet Standardı",
+                item7: "Uzun Vadeli İş Ortaklığı"
+            }
         },
         services: [
             {
@@ -494,7 +503,7 @@ const translations = {
             body: "Dear Mr. Doğukan,\n\nI am reaching out to you through your website to inquire about your professional web design and development processes.\n\nWe believe that you can add value to our current [Project Name/Sector] project with your vision and technical expertise.\n\nWe request a detailed meeting about your collaboration models and working principles.\n\nContact Information:\nName-Surname: \nPhone: \nCompany (If any): \n\nLooking forward to your valuable feedback.\n\nSincerely."
         },
         whatsappButton: {
-            popup: "Need help? Chat with us! 👋"
+            popup: "Let's start your digital project 🔥"
         },
         marquee: {
             strategy: "Digital Strategy",
@@ -516,7 +525,16 @@ const translations = {
             headline: "We Build Digital Experiences For Your Brand",
             subheadline: "Transforming your business through strategic design and premium development.",
             cta: "Start Project",
-            secondaryCta: "View Our Work"
+            secondaryCta: "View Our Work",
+            carousel: {
+                item1: "UX Focused Design",
+                item2: "Conversion Driven Approach",
+                item3: "Performance & Speed Optimization",
+                item4: "Modern Web Technologies",
+                item5: "Secure & Scalable Architecture",
+                item6: "Global Service Standard",
+                item7: "Long Term Partnership"
+            }
         },
         services: [
             {
@@ -942,7 +960,7 @@ const translations = {
         },
         whatsappMessage: "مرحباً، أود مناقشة مشروعي.",
         whatsappButton: {
-            popup: "تحتاج مساعدة؟ تحدث معنا! 👋"
+            popup: "لنبدأ مشروعك الرقمي 🔥"
         },
         technologies: "التكنولوجيا والخبرات",
         hero: {
@@ -953,7 +971,16 @@ const translations = {
             headline: "نحن نبني تجارب رقمية لعلامتك التجارية",
             subheadline: "تحويل عملك من خلال التصميم الاستراتيجي والتطوير المتميز.",
             cta: "ابدأ المشروع",
-            secondaryCta: "شاهد أعمالنا"
+            secondaryCta: "شاهد أعمالنا",
+            carousel: {
+                item1: "تصميم يركز على تجربة المستخدم",
+                item2: "نهج مدفوع بالتحويل",
+                item3: "الأداء وتحسين السرعة",
+                item4: "تقنيات الويب الحديثة",
+                item5: "بنية آمنة وقابلة للتطوير",
+                item6: "معيار الخدمة العالمية",
+                item7: "شراكة طويلة الأمد"
+            }
         },
         services: [
             {
@@ -1433,7 +1460,7 @@ const translations = {
         },
         whatsappMessage: "Hallo, ich möchte mein Projekt besprechen.",
         whatsappButton: {
-            popup: "Hilfe benötigt? Schreib uns! 👋"
+            popup: "Lass uns dein digitales Projekt starten 🔥"
         },
         technologies: "Technologien & Expertise",
         hero: {
@@ -1444,7 +1471,16 @@ const translations = {
             headline: "Wir bauen digitale Erlebnisse für Ihre Marke",
             subheadline: "Transformieren Sie Ihr Unternehmen durch strategisches Design und Premium-Entwicklung.",
             cta: "Projekt starten",
-            secondaryCta: "Unsere Arbeiten ansehen"
+            secondaryCta: "Unsere Arbeiten ansehen",
+            carousel: {
+                item1: "UX-Fokussiertes Design",
+                item2: "Conversion-Getriebener Ansatz",
+                item3: "Leistung & Geschwindigkeitsoptimierung",
+                item4: "Moderne Webtechnologien",
+                item5: "Sichere & Skalierbare Architektur",
+                item6: "Globaler Servicestandard",
+                item7: "Langfristige Partnerschaft"
+            }
         },
         services: [
             {
@@ -1924,7 +1960,7 @@ const translations = {
         },
         whatsappMessage: "Ciao, vorrei discutere del mio progetto.",
         whatsappButton: {
-            popup: "Serve aiuto? Chatta con noi! 👋"
+            popup: "Iniziamo il tuo progetto digitale 🔥"
         },
         technologies: "Tecnologie & Competenze",
         hero: {
@@ -1935,7 +1971,16 @@ const translations = {
             headline: "Costruiamo esperienze digitali per il tuo brand",
             subheadline: "Trasformiamo il tuo business attraverso design strategico e sviluppo premium.",
             cta: "Inizia Progetto",
-            secondaryCta: "Vedi i nostri lavori"
+            secondaryCta: "Vedi i nostri lavori",
+            carousel: {
+                item1: "Design incentrato sulla UX",
+                item2: "Approccio orientato alla conversione",
+                item3: "Ottimizzazione delle prestazioni e della velocità",
+                item4: "Tecnologie Web Moderne",
+                item5: "Architettura sicura e scalabile",
+                item6: "Standard di servizio globale",
+                item7: "Partnership a lungo termine"
+            }
         },
         services: [
             {
@@ -2415,7 +2460,7 @@ const translations = {
         },
         whatsappMessage: "Hola, me gustaría discutir mi proyecto.",
         whatsappButton: {
-            popup: "¿Necesitas ayuda? ¡Contáctanos! 👋"
+            popup: "Iniciemos tu proyecto digital 🔥"
         },
         technologies: "Tecnologías & Experiencia",
         hero: {
@@ -2426,7 +2471,16 @@ const translations = {
             headline: "Construimos experiencias digitales para tu marca",
             subheadline: "Transformando tu negocio a través de diseño estratégico y desarrollo premium.",
             cta: "Iniciar Proyecto",
-            secondaryCta: "Ver Nuestro Trabajo"
+            secondaryCta: "Ver Nuestro Trabajo",
+            carousel: {
+                item1: "Diseño centrado en UX",
+                item2: "Enfoque impulsado por la conversión",
+                item3: "Rendimiento y optimización de velocidad",
+                item4: "Tecnologías web modernas",
+                item5: "Arquitectura segura y escalable",
+                item6: "Estándar de servicio global",
+                item7: "Asociación a largo plazo"
+            }
         },
         services: [
             {

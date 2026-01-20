@@ -208,15 +208,10 @@ const Footer = () => {
                 </div>
 
                 {/* Bottom Bar */}
-                <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-                    <div className="text-center md:text-left">
+                <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-center items-center gap-4">
+                    <div className="text-center">
                         <p className="text-text-gray text-sm font-light">
                             &copy; 2026 {t('footer.rights')} by <span className="text-white font-medium">Doğukan.dizayn</span>
-                        </p>
-                    </div>
-                    <div className="text-center md:text-right">
-                        <p className="text-text-gray/70 text-xs uppercase tracking-wider">
-                            {t('footer.tagline')}
                         </p>
                     </div>
                 </div>

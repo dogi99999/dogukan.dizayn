@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { X, ArrowRight } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
-const ProjectDetailModal = ({ project, onClose }) => {
+const ProjectDetailModal = ({ project, onClose, onStartProject }) => {
     const { t, language } = useLanguage();
 
     if (!project) return null;
@@ -82,7 +82,13 @@ const ProjectDetailModal = ({ project, onClose }) => {
                                 ))}
                             </ul>
                         </div>
-                        <button className="w-full bg-brand-orange text-white py-4 rounded-xl font-medium hover:bg-brand-orange/90 transition-colors flex items-center justify-center gap-2">
+                        <button
+                            onClick={() => {
+                                onClose();
+                                if (onStartProject) onStartProject();
+                            }}
+                            className="w-full bg-brand-orange text-white py-4 rounded-xl font-medium hover:bg-brand-orange/90 transition-colors flex items-center justify-center gap-2"
+                        >
                             {t('portfolio.cta')}
                             <ArrowRight className="w-4 h-4" />
                         </button>

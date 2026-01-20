@@ -18,8 +18,14 @@ const ParticleBackground = () => {
         const brandColors = ['#FFFFFF', '#FF5500', '#1A1A1A']; // White, Orange, Gray
 
         const resizeCanvas = () => {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
+            const parent = canvas.parentElement;
+            if (parent) {
+                canvas.width = parent.clientWidth;
+                canvas.height = parent.clientHeight;
+            } else {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
         };
 
         class Particle {
