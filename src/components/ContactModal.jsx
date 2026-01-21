@@ -1,10 +1,32 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Mail, MessageCircle } from 'lucide-react';
+import { X, Mail, MessageCircle, Check } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 const ContactModal = ({ isOpen, onClose }) => {
     const { t } = useLanguage();
+    const [copied, setCopied] = useState(false);
+    const [isMobile, setIsMobile] = useState(false);
+
+    useEffect(() => {
+        const checkMobile = () => {
+            setIsMobile(window.innerWidth < 768);
+        };
+
+        checkMobile();
+        window.addEventListener('resize', checkMobile);
+
+        return () => window.removeEventListener('resize', checkMobile);
+    }, []);
+
+    const handleEmailClick = (e) => {
+        if (!isMobile) {
+            e.preventDefault();
+            navigator.clipboard.writeText('info@dogukandizayn.com');
+            setCopied(true);
+            setTimeout(() => setCopied(false), 2000);
+        }
+    };
 
     if (!isOpen) return null;
 
@@ -59,11 +81,18 @@ const ContactModal = ({ isOpen, onClose }) => {
                             </div>
 
                             <a
-                                href={`mailto:info@dogukandizayn.com?subject=${encodeURIComponent(t('emailTemplate.subject'))}&body=${encodeURIComponent(t('emailTemplate.body'))}`}
-                                className="flex items-center justify-center gap-3 w-full bg-white text-black font-bold py-4 rounded-lg hover:bg-gray-200 transition-all active:scale-95"
+                                href={isMobile ? `mailto:info@dogukandizayn.com?subject=${encodeURIComponent(t('emailTemplate.subject'))}&body=${encodeURIComponent(t('emailTemplate.body'))}` : undefined}
+                                onClick={handleEmailClick}
+                                className={`flex items-center justify-center gap-3 w-full font-bold py-4 rounded-lg transition-all active:scale-95 cursor-pointer ${copied
+                                        ? 'bg-green-500 text-white hover:bg-green-600'
+                                        : 'bg-white text-black hover:bg-gray-200'
+                                    }`}
                             >
-                                <Mail size={20} />
-                                {t('contactModal.email')}
+                                {copied ? <Check size={20} /> : <Mail size={20} />}
+                                {isMobile
+                                    ? t('contactModal.email')
+                                    : (copied ? t('contactModal.emailCopied') : t('contactModal.emailCopy'))
+                                }
                             </a>
                         </div>
                     </div>

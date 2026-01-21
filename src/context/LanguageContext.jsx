@@ -149,6 +149,8 @@ const translations = {
                 title: "Dönüşümü Başlatmaya Hazır mısın?",
                 subtitle: "Hemen iletişime geç, projen için en iyi teklifi sana özel hazırlayalım.",
                 email: "E-posta ile Gönder",
+                emailCopy: "Mail Adresini Kopyala",
+                emailCopied: "Kopyalandı!",
                 whatsapp: "WhatsApp'ta Hazır Mesaj ile Başla"
             }
         },
@@ -184,6 +186,8 @@ const translations = {
             title: "Projeyi Hayata Geçirelim",
             whatsapp: "WhatsApp'ta Hızlı Başlat",
             email: "E-posta Gönder",
+            emailCopy: "Mail Adresini Kopyala",
+            emailCopied: "Kopyalandı!",
             or: "VEYA",
             cancel: "İptal"
         },
@@ -608,6 +612,8 @@ const translations = {
                 title: "Ready to Start Converting?",
                 subtitle: "Contact us now for a custom quote tailored to your project.",
                 email: "Send via Email",
+                emailCopy: "Copy Mail Address",
+                emailCopied: "Copied!",
                 whatsapp: "Start with Pre-filled Message"
             }
         },
@@ -643,6 +649,8 @@ const translations = {
             title: "Let's Bring Your Project to Life",
             whatsapp: "Quick Start on WhatsApp",
             email: "Send an Email",
+            emailCopy: "Copy Mail Address",
+            emailCopied: "Copied!",
             or: "OR",
             cancel: "Cancel"
         },
